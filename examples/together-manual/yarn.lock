@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@helicone/helpers@^1.0.1":
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/@helicone/helpers/-/helpers-1.0.1.tgz#f586f910b59296877a08a0224574d3600de6a3f5"
-  integrity sha512-NLKH7eek00FYUUX6mwEL4Nw6TybA34AHjx8/GaFR1XyyITRJf3YFmMjNKBpLQdAcFSzTj2Tem7M+bVWBJOFQpw==
+"@helicone/helpers@^1.0.2":
+  version "1.8.3"
+  resolved "https://registry.yarnpkg.com/@helicone/helpers/-/helpers-1.8.3.tgz#ec1910fd8f6b3d2687822c523a69f2021c34d268"
+  integrity sha512-CITqMUOxveQYvr+692mfKMQljQi2m5TZ9W52dISEgenzgBAFW48a1oVv/kxCHMrPu/mqAXPxB4uSNpigfv9Myg==
 
 "@types/node-fetch@^2.6.4":
   version "2.6.11"
@@ -107,9 +107,9 @@ bindings@~1.2.1:
   integrity sha512-u4cBQNepWxYA55FunZSM7wMi55yQaN0otnhhilNoWHq0MfOfJeQx0v0mRRpolGOExPjZcl6FtB0BB8Xkb88F0g==
 
 brace-expansion@^1.1.7:
-  version "1.1.11"
-  resolved "https://registry.npmjs.org/brace-expansion/-/brace-expansion-1.1.11.tgz"
-  integrity sha512-iCuPHDFgrHX7H2vEI/5xpz07zSHB00TpugqhmYtVmMO6518mCuRMoOYFldEBl0g187ufozdaHgWKcYFb61qGiA==
+  version "1.1.13"
+  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-1.1.13.tgz#d37875c01dc9eff988dd49d112a57cb67b54efe6"
+  integrity sha512-9ZLprWS6EENmhEOpjCYW2c8VkmOvckIJZfkr7rBW6dObmfgJ/L1GpSYW5Hpo9lDz4D1+n0Ckz8rU7FwHDQiG/w==
   dependencies:
     balanced-match "^1.0.0"
     concat-map "0.0.1"
@@ -384,9 +384,9 @@ parquetjs@^0.11.2:
     lzo "^0.4.0"
 
 picomatch@^2.0.4, picomatch@^2.2.1:
-  version "2.3.1"
-  resolved "https://registry.npmjs.org/picomatch/-/picomatch-2.3.1.tgz"
-  integrity sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==
+  version "2.3.2"
+  resolved "https://registry.yarnpkg.com/picomatch/-/picomatch-2.3.2.tgz#5a942915e26b372dc0f0e6753149a16e6b1c5601"
+  integrity sha512-V7+vQEJ06Z+c5tSye8S+nHUfI51xoXIXjHQ99cQtKUkQqqO1kO/KCJUfZXuB47h/YBlDhah2H3hdUGXn8ie0oA==
 
 process-nextick-args@~2.0.0:
   version "2.0.1"
