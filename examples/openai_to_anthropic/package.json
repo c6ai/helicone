@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.27.1",
-    "@azure/identity": "^4.4.1",
+    "@azure/identity": "^4.13.1",
     "dotenv": "^16.0.3",
     "https": "^1.0.0",
     "openai": "^4.0.0"
